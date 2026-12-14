@@ -1,0 +1,48 @@
+name: claude-directory
+
+# Publishes the Claude plugin directory copy (scripts/build-claude-directory.mjs) to the
+# claude-directory branch, which the directory submission tracks.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: claude-directory
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate
+        run: node scripts/validate.mjs
+      - name: Build
+        run: node scripts/build-claude-directory.mjs "$RUNNER_TEMP/claude-directory"
+      - name: Publish
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin claude-directory > /dev/null; then
+            git fetch origin claude-directory
+            git worktree add branch origin/claude-directory
+            git -C branch switch -c claude-directory
+          else
+            git worktree add --orphan -b claude-directory branch
+          fi
+          find branch -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -a "$RUNNER_TEMP/claude-directory/." branch/
+          cd branch
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Build from ${GITHUB_SHA::7}"
+          git push origin claude-directory
