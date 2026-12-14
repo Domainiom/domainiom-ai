@@ -69,6 +69,8 @@ Domainiom, disconnect, connect again and tick it). Do not look for a way around 
 - **Stay in Domainiom's lane.** Billing, plan changes, password, two-factor, account deletion and Telegram
   linking are dashboard-only; point the person to the `dashboard` URL from `get_account`.
 - **Speak the person's language.** Tool output is English; answer in the language the person uses.
+- **Write full domains in answers.** The examples in these skills write a domain as `<domain>`, or as a
+  name plus its extensions (roastly with .com and .co), but the person always sees full domains.
 
 ## Reading results
 

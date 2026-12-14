@@ -53,7 +53,7 @@ Briefing format and a weekly variant: [references/briefing.md](references/briefi
 
 ## Examples
 
-- "Tell me when roastly.com frees up" → `check_availability`; if taken: `add_to_watchlist` with notify;
+- "Tell me when <domain> frees up" → `check_availability`; if taken: `add_to_watchlist` with notify;
   mention `forSale` if listed.
 - ".ai fiyatı 60 doların altına düşerse haber ver" → `get_extension_prices` `ai` → if today's cheapest is
   above 60: `create_price_alert` `{ extension: "ai", kind: "register", targetPrice: 60, currency: "USD" }`;

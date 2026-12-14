@@ -24,10 +24,10 @@ Markdown clients:
 ```markdown
 | Domain | First year | Renews at | Where | |
 |---|---|---|---|---|
-| roastly.co | $8.99 (code `CO99`) | $28.98 | Porkbun | [Register](buyUrl) |
+| `<domain>` | $8.99 (code `CO99`) | $28.98 | Porkbun | [Register](buyUrl) |
 ```
 
-Plain-text clients: `roastly.co — $8.99 first year, renews at $28.98 — Porkbun: <buyUrl>`
+Plain-text clients: `<domain> — $8.99 first year, renews at $28.98 — Porkbun: <buyUrl>`
 
 Disclosure, once per conversation:
 

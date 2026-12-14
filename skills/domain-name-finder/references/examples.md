@@ -13,20 +13,20 @@ Request: "Name for an invoice tool for freelancers. Under $20 a year."
 
 ## Variations of a taken name, no AI runs
 
-Request: "roastly.com is taken. Find me something close."
+Request: "The .com of roastly is taken. Find me something close."
 
-1. `check_availability` `{ name: "roastly.com" }` → taken; check `forSale`.
-2. Brainstorm: getroastly.com, roastlyhq.com, tryroastly.com, roastly.co, roastly.app, roastlycoffee.com,
-   roastli.com, roastery.ly …
+1. `check_availability` `{ name: "roastly", extensions: ["com"] }` → taken; check `forSale`.
+2. Brainstorm: getroastly, roastlyhq, tryroastly, roastlycoffee and roastli with .com; roastly with .co and
+   .app; roastery with .ly …
 3. One `bulk_check_availability` with all of them.
-4. Present available ones, cheapest renewal first; mention the aftermarket price of `roastly.com` if listed.
-5. Offer `add_to_watchlist` for `roastly.com`.
+4. Present available ones, cheapest renewal first; mention the aftermarket price of the taken .com if listed.
+5. Offer `add_to_watchlist` for the taken .com.
 
 ## A local Turkish business
 
 Request: "Ankara'da çiçekçi açıyorum, alan adı lazım."
 
-1. Language TR, market Turkey, extensions `com.tr`, `com`, `net`.
-2. `generate_domain_names` `{ language: "tr", style: "turkish", description: "Ankara'da çiçekçi", extensions: ["com.tr", "com", "net"] }`.
+1. Language TR, market Turkey, extensions: the Turkish commercial extension, `com`, `net`.
+2. `generate_domain_names` `{ language: "tr", style: "turkish", description: "Ankara'da çiçekçi", extensions }` with those three.
 3. Also brainstorm descriptive + place: ankaracicek, cicekankara, ankaracicekci … and bulk check.
 4. Reply in Turkish, with the Turkish disclosure line.

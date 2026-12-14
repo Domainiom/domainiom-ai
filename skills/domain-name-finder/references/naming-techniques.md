@@ -24,7 +24,7 @@ that one".
 - Suffixes that read naturally: -ci/-cı (kahveci), -lik (kahvelik), -im (kahvem), -evi (kahveevi),
   -dunyasi, -sepeti, -market.
 - Check that the plain-ASCII form is not an unwanted English word.
-- `.com.tr` suits Turkish businesses. Check `tr` too with `check_availability` if Domainiom's catalog
+- The Turkish commercial extension suits Turkish businesses. Check plain `tr` too with `check_availability` if Domainiom's catalog
   lists it (`search_extensions` with query `tr`). Registration rules for country extensions vary:
   tell the person to read the registrar's rules for that extension.
 
@@ -33,6 +33,6 @@ that one".
 - Radio test: someone hears it once, can they type it?
 - Length: 6–12 letters is the sweet spot; under 6 is usually taken or premium.
 - No hyphens or digits unless they are the brand.
-- Avoid names that end in the extension's letters awkwardly (`techio.io`).
+- Avoid names that end in the extension's letters awkwardly (techio with .io).
 - Search intent: descriptive names can help SEO a little; brandable names build a brand. Say which one
   the person is getting.
