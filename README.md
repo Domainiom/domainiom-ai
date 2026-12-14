@@ -210,6 +210,6 @@ The OpenAI package merges `openai/listing.json` into copies of `plugin.json` (as
 the repo stay valid for every other app. `--check` validates the listing without writing the ZIP.
 
 Issues and ideas: [GitHub issues](https://github.com/Domainiom/domainiom-ai/issues) or
-hello@domainiom.com. Privacy: [domainiom.com/legal/privacy](https://domainiom.com/legal/privacy).
+info@domainiom.com. Privacy: [domainiom.com/legal/privacy](https://domainiom.com/legal/privacy).
 
 MIT licensed.

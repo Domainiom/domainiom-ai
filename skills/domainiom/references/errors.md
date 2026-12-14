@@ -19,7 +19,7 @@ succeeded partly.
 | `not_found` | The id does not exist or is not theirs. | Call the matching `list_*` tool for current ids. |
 | `invalid_input`, `invalid_name`, `unknown_extensions` | The input failed validation. | Fix it as the message says (letters, digits and hyphens; extensions without the dot; an extension Domainiom knows — `search_extensions` lists them). |
 | `unavailable` | A dependency is down or switched off (for example the name generator). | Say so and offer an alternative path. |
-| `internal` | Something failed on Domainiom's side. | Try once more; if it fails again, tell the person and suggest hello@domainiom.com. |
+| `internal` | Something failed on Domainiom's side. | Try once more; if it fails again, tell the person and suggest info@domainiom.com. |
 
 An HTTP 401 from the server (not a tool error) means the sign-in expired or the app was disconnected:
 the person reconnects from their AI app (for Claude Code: `/mcp` → domainiom → Authenticate).

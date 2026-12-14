@@ -68,4 +68,4 @@ Gemini, Antigravity, Zed, Devin), `./scripts/install-skills.sh claude`, `./scrip
 Yapay zekâ sizi bir kayıt firmasına yönlendirirken araçların döndürdüğü Domainiom linklerini
 (`domainiom.com/go/…`) kullanır. Domainiom firmadan komisyon alabilir; ödediğiniz fiyat değişmez.
 
-Sorular: hello@domainiom.com · Lisans: MIT
+Sorular: info@domainiom.com · Lisans: MIT
