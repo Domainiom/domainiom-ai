@@ -6,16 +6,16 @@
 ## Domainiom — 14 Dec
 
 **Act today**
-- roastly.com is available again → [Register $10.44](buyUrl) (renews $10.44)
-- shop-example.com expires in 3 days, auto-renew off
+- <domain> is available again → [Register $10.44](buyUrl) (renews $10.44)
+- <domain> expires in 3 days, auto-renew off
 
 **Price alerts**
 - .io first year dropped to $28.50 at Porkbun (your target $30) → [Register](buyUrl)
 
 **Watchlist**
-- getkahve.com entered pending delete (drops ~18 Dec)
+- <domain> entered pending delete (drops ~18 Dec)
 
-**New expired-domain matches** — "short coffee .com" (4 new): brewly.com, …
+**New expired-domain matches** — "short coffee .com" (4 new): <domain>, …
 
 7 notifications covered. Mark them read?
 ```

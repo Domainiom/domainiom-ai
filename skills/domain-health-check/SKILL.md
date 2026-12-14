@@ -51,7 +51,7 @@ Start with a one-line verdict, then findings by severity (critical, warning, goo
 one or two lines and the exact record to add when there is one:
 
 ```markdown
-**example.com: 2 problems, 1 warning**
+**<domain>: 2 problems, 1 warning**
 
 🔴 DMARC missing — add a TXT record on `_dmarc` = `v=DMARC1; p=quarantine`, plus a `rua` tag for reports
 🔴 SSL for the www host expires in 6 days (Let's Encrypt) — check the auto-renewal on the server

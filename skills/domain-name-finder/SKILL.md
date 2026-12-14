@@ -19,7 +19,7 @@ If the request is thin, ask at most three questions in one message, and offer de
 just say "go":
 
 - What it does and for whom (one sentence).
-- Language and market: English, Turkish or both; global or one country (`com.tr`, `de`, `co.uk`).
+- Language and market: English, Turkish or both; global or one country (Turkey, Germany, the UK).
 - Feel: brandable (invented, like Spotify), descriptive (says what it does), compound (two words),
   short (≤6 letters), Turkish.
 - Constraints: must-have word, max length, extensions they accept, budget per year.
@@ -71,7 +71,7 @@ A ranked table (best first), then one line on why the top pick wins:
 
 | # | Domain | First year | Renews | Registrar | Notes | |
 |---|---|---|---|---|---|---|
-| 1 | name.com | $10.44 | $10.44 | Cloudflare | short, easy to say | [Register](buyUrl) |
+| 1 | <domain> | $10.44 | $10.44 | Cloudflare | short, easy to say | [Register](buyUrl) |
 
 - Link only the `buyUrl` values the tools returned, and add the one-line referral disclosure the first
   time (see `domainiom` → buying links).
@@ -81,10 +81,10 @@ A ranked table (best first), then one line on why the top pick wins:
 
 ## Examples
 
-- "Kahve dükkanım için isim bul, .com.tr olsun" → Turkish, local; `generate_domain_names` with
-  `language: tr`, `style: turkish`, `extensions: ["com.tr", "com"]`. Registration rules for country
+- "Kahve dükkanım için isim bul, Türkiye uzantısı olsun" → Turkish, local; `generate_domain_names` with
+  `language: tr`, `style: turkish`, `extensions` with the Turkish commercial extension and `com`. Registration rules for country
   extensions differ; tell the person to read the registrar's rules before paying.
-- "Is roastly.com free? If not, what's close?" → `check_availability` `roastly.com`; if taken, check
-  `forSale`, then variations (`getroastly`, `roastlyhq`, `roastly.co`) in one bulk call.
+- "Is roastly free as a .com? If not, what's close?" → `check_availability` `{ name: "roastly", extensions: ["com"] }`;
+  if taken, check `forSale`, then variations (getroastly, roastlyhq, roastly with .co) in one bulk call.
 
 More worked examples: [references/examples.md](references/examples.md).

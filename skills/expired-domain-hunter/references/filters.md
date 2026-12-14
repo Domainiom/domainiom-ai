@@ -26,7 +26,7 @@
 | Free right now, dropped this week | `statuses: ["available"], droppedWithin: 7` |
 | Dropping in the next 3 days | `statuses: ["pending_delete"], within: 3, sort: "drop"` |
 | Names wanted elsewhere | `minTlds: 5, maxLength: 10, charset: "no_hyphens"` |
-| Turkish market | `exts: ["com.tr","com"], charset: "letters"`, Turkish keywords in `q` |
+| Turkish market | `exts` with the Turkish commercial extension and `com`, `charset: "letters"`, Turkish keywords in `q` |
 | Cheap to keep | add `maxPrice: 15` and check `renewUsd` before recommending |
 
 Combine `exclude` with common spam words when the person wants clean brandables (for example `casino`,

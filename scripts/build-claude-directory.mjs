@@ -44,6 +44,7 @@ const FLAGGED = [
   [/https?:\/\/|\bwww\.|mailto:|[\w.+-]+@[\w-]+\.[a-z]{2,}/i, 'web address or email'],
   [/\$\{?[A-Z][A-Z0-9_]{2,}\}?|\$\{[^}]*\}|&#\d+;/, 'variable or character code'],
   [/\b(npm|npx|pnpm|yarn|pip|brew|curl|wget|git clone|install(s|ed|ing)?|download(s|ed|ing)?|requirements)\b/i, 'install, download or package word'],
+  [/\b[a-z0-9-]+(\.[a-z0-9-]+)*\.(com|net|org|io|co|app|dev|ai|tr|de|uk|ly|me|xyz|info|biz|shop|store|online|site|tech|us|eu|nl|fr|es|it)\b/i, 'domain name'],
   [/\.mcp\.json|settings(\.local)?\.json|\.toml\b|CLAUDE(\.local)?\.md|AGENTS\.md|--allowedTools|SessionStart|\bhooks?\b/i, 'settings file, agent file or hook'],
 ]
 const flagged = files

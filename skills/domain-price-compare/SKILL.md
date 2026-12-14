@@ -1,6 +1,6 @@
 ---
 name: domain-price-compare
-description: Finds where a domain or extension is cheapest to register, renew or transfer using Domainiom's daily prices from 140+ registrars - total cost over several years, renewal traps, working coupon codes, registrar-vs-registrar comparisons and transfer savings for domains the person already owns. Use when someone asks for the cheapest registrar, the price of an extension (.com, .io, .ai, .com.tr), whether a coupon exists, Namecheap vs Porkbun style comparisons, or how to cut their renewal bill.
+description: Finds where a domain or extension is cheapest to register, renew or transfer using Domainiom's daily prices from 140+ registrars - total cost over several years, renewal traps, working coupon codes, registrar-vs-registrar comparisons and transfer savings for domains the person already owns. Use when someone asks for the cheapest registrar, the price of an extension (.com, .io, .ai, Turkish extensions), whether a coupon exists, Namecheap vs Porkbun style comparisons, or how to cut their renewal bill.
 license: MIT
 metadata:
   author: Domainiom
@@ -17,7 +17,7 @@ All catalog prices are USD.
 | The person wants | Do this |
 |---|---|
 | Cheapest place for one extension | `get_extension_prices` `{ extension }` → rows cheapest first, with renew and transfer prices and coupons |
-| Price of one specific name | `check_availability` `{ name: "name.ext" }` → status, cheapest first-year and renewal, registrar, `code`, `buyUrl` |
+| Price of one specific name | `check_availability` `{ name: "<domain>" }` → status, cheapest first-year and renewal, registrar, `code`, `buyUrl` |
 | Cheapest extensions overall or in a category | `search_extensions` `{ sort: "price" }` or `{ sort: "renew" }`, `category` such as `tech` or `country` |
 | Two registrars head to head | `compare_registrars` `{ a, b }` (slugs) |
 | One registrar's prices and coupons | `get_registrar` `{ slug }` |

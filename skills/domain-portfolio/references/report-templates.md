@@ -9,12 +9,12 @@ person's language.
 ## Renewals, next 90 days — total ≈ $412.50
 
 **Needs attention**
-- ⚠️ shop-example.com — expires in 5 days (19 Dec), auto-renew off, $12.98
-- ⚠️ api.example.com SSL — status error since 12 Dec (host not answering on 443)
+- ⚠️ <domain> — expires in 5 days (19 Dec), auto-renew off, $12.98
+- ⚠️ <host> SSL — status error since 12 Dec (host not answering on 443)
 
 | Date | Days | Item | Type | Auto-renew | Price |
 |---|---|---|---|---|---|
-| 19 Dec | 5 | shop-example.com | Domain | Off | $12.98 |
+| 19 Dec | 5 | <domain> | Domain | Off | $12.98 |
 | 02 Jan | 19 | Hetzner CX22 | VPS (monthly) | On | €4.51 |
 | … | | | | | |
 
@@ -37,8 +37,8 @@ person's language.
 
 ```markdown
 Added 37 domains. Skipped 5:
-- already tracked (3): a.com, b.net, c.io
-- invalid (1): exa mple.com
-- plan limit (1): z.dev — your Free plan holds 10 domains
+- already tracked (3): <domain>, <domain>, <domain>
+- invalid (1): a name with a space in it
+- plan limit (1): <domain> — your Free plan holds 10 domains
 2 domains could not be read yet (status unknown): I can refresh them later.
 ```

@@ -64,5 +64,5 @@ Removing from Domainiom never cancels anything at the registrar or host.
 - "Bu listeyi ekle: …" → normalise, dedupe against `list_domains`, check room, `add_domains`, report in
   Turkish.
 - "What renews in the next 3 months and what will it cost?" → renewal calendar with totals.
-- "Tag all .com.tr domains as 'tr-clients'" → `list_domains` `query: ".com.tr"` → confirm count →
+- "Tag all my Turkish domains as 'tr-clients'" → `list_domains` with the extension as `query` → confirm count →
   `update_domain` each with merged tags (keep existing tags).

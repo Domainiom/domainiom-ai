@@ -35,7 +35,7 @@ Call `get_account` before any bulk write, so you know how much room the plan has
 
 | Tool | Scope | What it does | Input |
 |---|---|---|---|
-| `check_availability` | none | Live availability of one name across extensions, with the cheapest first-year and renewal price, the registrar, a coupon code when there is one, and aftermarket listings. | `name` (a name like `kahve`, or a domain like `kahve.com.tr` to check that first), `extensions?` (up to 50, no dot; omit for the popular set) |
+| `check_availability` | none | Live availability of one name across extensions, with the cheapest first-year and renewal price, the registrar, a coupon code when there is one, and aftermarket listings. | `name` (a name like `kahve`, or a full domain to check that one first), `extensions?` (up to 50, no dot; omit for the popular set) |
 | `bulk_check_availability` | none | Availability for a list of full domains. Up to 250 per call on Free, 500 on paid plans; 60 lists an hour. | `domains` (full domains) |
 | `generate_domain_names` | ai:generate | AI name ideas for a business, each checked with prices and a short reason. Uses one AI run. | `description` (3–500 chars), `language?` (`en` \| `tr`), `style?` (`brandable` \| `descriptive` \| `compound` \| `short` \| `turkish`), `extensions?` (1–5, default com, io, ai), `minLength?`, `maxLength?`, `liked?` (≤20 names), `disliked?` (≤50 names) |
 
@@ -56,7 +56,7 @@ All take `domain` (or `hostname` / `input`). 30 runs a minute across these tools
 | `dns_propagation` | Asks 16 public resolvers worldwide and shows whether they agree. | `type?`: `A` (default) `AAAA` `MX` `NS` `TXT` |
 | `ssl_check` | The certificate a host serves: issuer, validity, days left, chain, protocols. | `hostname`, `port?` (default 443) |
 | `email_auth_check` | SPF, DKIM and DMARC records, scored. | — |
-| `punycode_convert` | Internationalized domain ⇄ punycode (`münchen.de` ⇄ `xn--mnchen-3ya.de`). | `input` |
+| `punycode_convert` | Internationalized domain ⇄ punycode (`münchen` ⇄ `xn--mnchen-3ya`, extension unchanged). | `input` |
 
 ## Prices and registrars (no scope)
 
