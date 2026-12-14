@@ -48,7 +48,8 @@ To add the skills, zip each folder in [`skills/`](skills) and upload it in Claud
 
 ### Claude Code
 
-Install the plugin (server, skills, slash commands and a research subagent):
+Install the plugin (server, skills, slash commands and a research subagent) from
+[Claude's plugin directory](https://claude.ai/customize/plugins/id/896d0ff7-7fae-4392-9fde-1a93010f3c5f%40anthropic-plugin-directory), or with:
 
 ```text
 /plugin marketplace add Domainiom/domainiom-ai
