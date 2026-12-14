@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.domainiom/domainiom",
+  "title": "Domainiom",
+  "description": "Domain availability, prices from 140+ registrars, WHOIS/DNS/SSL tools and your domain portfolio.",
+  "version": "1.0.0",
+  "websiteUrl": "https://domainiom.com/mcp",
+  "repository": { "url": "https://github.com/Domainiom/domainiom-ai", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://api.domainiom.com/mcp" }]
+}

@@ -1,0 +1,5 @@
+{
+  "context_servers": {
+    "domainiom": { "url": "https://api.domainiom.com/mcp" }
+  }
+}

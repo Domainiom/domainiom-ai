@@ -1,0 +1,10 @@
+# Changelog
+
+## 1.0.0 — 2026-12-14
+
+- Domainiom MCP server setup for Claude, Claude Code, ChatGPT, Codex, Gemini CLI, Antigravity, Cursor,
+  VS Code, Devin, Zed, Goose, Cline and LM Studio.
+- Seven Agent Skills: `domainiom`, `domain-name-finder`, `domain-price-compare`, `domain-portfolio`,
+  `domain-health-check`, `expired-domain-hunter`, `domain-watch-alerts`.
+- Claude Code plugin with ten `/domainiom:*` commands and the `domain-researcher` subagent.
+- Gemini CLI extension with seven commands; Agent Plugins manifest; MCP Registry entry.

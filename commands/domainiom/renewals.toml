@@ -1,0 +1,5 @@
+description = "Renewal calendar and cost forecast for domains, SSL and hosting"
+prompt = """
+Build the renewal calendar. Period in days: "{{args}}" (use 90 when empty or not a number).
+Use the domain-portfolio skill: merge domains, certificates and hosting, flag what needs action, total the cost by month.
+"""

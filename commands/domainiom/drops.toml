@@ -1,0 +1,5 @@
+description = "Find expired and expiring domains from a plain-language wish"
+prompt = """
+Hunt expired domains for: {{args}}
+Use the expired-domain-hunter skill: state the filters in one line, search by score, judge the top candidates, offer to register, watch or save the search.
+"""

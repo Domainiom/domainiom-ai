@@ -1,0 +1,5 @@
+description = "Check a name or domain across extensions with live prices and register links"
+prompt = """
+Check availability for: {{args}}
+Follow the domainiom and domain-name-finder skills. Call check_availability. Show domain, status, first year, renewal, registrar, coupon and buyUrl, available first. For taken names mention forSale listings and offer to watch the name.
+"""

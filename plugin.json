@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "domainiom",
+  "version": "1.0.0",
+  "description": "Domain names, prices and your portfolio inside your AI app: live availability, 140+ registrars' prices and coupons, WHOIS/DNS/SSL checks, renewals, watchlist, price alerts and expired domains, over Domainiom's MCP server with OAuth.",
+  "author": { "name": "Domainiom", "url": "https://domainiom.com" },
+  "homepage": "https://domainiom.com/mcp",
+  "repository": "https://github.com/Domainiom/domainiom-ai",
+  "license": "MIT",
+  "keywords": ["domains", "domain-names", "registrar", "dns", "ssl", "whois", "mcp", "expired-domains", "renewals"]
+}

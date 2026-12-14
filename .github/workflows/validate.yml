@@ -1,0 +1,25 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Skills, manifests and configs
+        run: node scripts/validate.mjs
+      - name: Shell scripts
+        run: bash -n scripts/install-skills.sh && bash -n scripts/package-skills.sh
+      - name: Skill zips
+        run: ./scripts/package-skills.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: skills
+          path: dist/*.zip

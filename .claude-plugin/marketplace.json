@@ -1,0 +1,12 @@
+{
+  "name": "domainiom",
+  "owner": { "name": "Domainiom", "url": "https://domainiom.com" },
+  "description": "Domainiom for Claude Code: domain search, prices and portfolio tools with skills.",
+  "plugins": [
+    {
+      "name": "domainiom",
+      "source": "./",
+      "description": "Domain names, prices and your portfolio inside Claude, over Domainiom's MCP server."
+    }
+  ]
+}

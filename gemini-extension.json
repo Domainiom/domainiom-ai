@@ -1,0 +1,11 @@
+{
+  "name": "domainiom",
+  "version": "1.0.0",
+  "description": "Domain names, prices and your portfolio: live availability, registrar prices and coupons, WHOIS/DNS/SSL checks, renewals, watchlist, price alerts and expired domains.",
+  "mcpServers": {
+    "domainiom": {
+      "httpUrl": "https://api.domainiom.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

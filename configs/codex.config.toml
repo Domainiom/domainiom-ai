@@ -1,0 +1,4 @@
+# ~/.codex/config.toml  (Codex CLI, IDE extension and ChatGPT desktop share it)
+[mcp_servers.domainiom]
+url = "https://api.domainiom.com/mcp"
+# Then sign in: codex mcp login domainiom

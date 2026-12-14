@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "domainiom": { "type": "streamableHttp", "url": "https://api.domainiom.com/mcp" }
+  }
+}

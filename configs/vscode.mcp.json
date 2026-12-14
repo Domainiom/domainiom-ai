@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "domainiom": { "type": "http", "url": "https://api.domainiom.com/mcp" }
+  }
+}

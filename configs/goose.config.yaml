@@ -1,0 +1,8 @@
+# ~/.config/goose/config.yaml
+extensions:
+  domainiom:
+    name: Domainiom
+    type: streamable_http
+    uri: https://api.domainiom.com/mcp
+    enabled: true
+    timeout: 300

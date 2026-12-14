@@ -1,0 +1,5 @@
+description = "Cheapest registrars for an extension or domain, with 3-year cost and coupons"
+prompt = """
+Compare prices for: {{args}}
+Use the domain-price-compare skill. Rank by 3-year cost, show coupons, link buyUrls and give one recommendation.
+"""

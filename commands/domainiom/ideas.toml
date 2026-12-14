@@ -1,0 +1,5 @@
+description = "Brainstorm available domain names for a business or project"
+prompt = """
+Find domain names for: {{args}}
+Use the domain-name-finder skill end to end and present a ranked shortlist of 5-7 with prices, renewals and buyUrl links.
+"""

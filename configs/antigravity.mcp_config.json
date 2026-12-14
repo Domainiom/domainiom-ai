@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "domainiom": { "serverUrl": "https://api.domainiom.com/mcp" }
+  }
+}
