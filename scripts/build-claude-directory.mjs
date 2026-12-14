@@ -15,8 +15,12 @@ const REPO = 'https://github.com/Domainiom/domainiom-ai'
 rmSync(out, { recursive: true, force: true })
 mkdirSync(join(out, '.claude-plugin'), { recursive: true })
 
+// The directory reads icon and privacyPolicyUrl, which Claude Code's own manifest check doesn't know
+// yet, so they live in this copy only. The icon is fixed on first submission: 512–2048 px square PNG.
 const { commands, agents, ...manifest } = JSON.parse(readFileSync(join(root, '.claude-plugin/plugin.json'), 'utf8'))
-writeFileSync(join(out, '.claude-plugin/plugin.json'), `${JSON.stringify(manifest, null, 2)}\n`)
+const listing = { ...manifest, privacyPolicyUrl: 'https://domainiom.com/legal/privacy', icon: './.claude-plugin/icon.png' }
+writeFileSync(join(out, '.claude-plugin/plugin.json'), `${JSON.stringify(listing, null, 2)}\n`)
+cpSync(join(root, 'assets/logo.png'), join(out, '.claude-plugin/icon.png'))
 cpSync(join(root, 'claude/commands'), join(out, 'commands'), { recursive: true })
 cpSync(join(root, 'claude/agents'), join(out, 'agents'), { recursive: true })
 cpSync(join(root, 'skills'), join(out, 'skills'), { recursive: true })
