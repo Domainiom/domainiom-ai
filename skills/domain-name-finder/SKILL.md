@@ -83,7 +83,7 @@ A ranked table (best first), then one line on why the top pick wins:
 
 - "Kahve dükkanım için isim bul, .com.tr olsun" → Turkish, local; `generate_domain_names` with
   `language: tr`, `style: turkish`, `extensions: ["com.tr", "com"]`. Registration rules for country
-  extensions differ; tell the person to check the registrar's requirements before paying.
+  extensions differ; tell the person to read the registrar's rules before paying.
 - "Is roastly.com free? If not, what's close?" → `check_availability` `roastly.com`; if taken, check
   `forSale`, then variations (`getroastly`, `roastlyhq`, `roastly.co`) in one bulk call.
 

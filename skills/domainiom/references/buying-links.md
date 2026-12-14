@@ -1,6 +1,6 @@
 # Linking people to a registrar
 
-Domainiom's links to registrars go through `https://domainiom.com/go/…`. The tools return them as `buyUrl`.
+Domainiom's links to registrars are Domainiom redirect links under `/go/`. The tools return them as `buyUrl`.
 
 ## Rules
 
@@ -24,10 +24,10 @@ Markdown clients:
 ```markdown
 | Domain | First year | Renews at | Where | |
 |---|---|---|---|---|
-| roastly.co | $8.99 (code `CO99`) | $28.98 | Porkbun | [Register](https://domainiom.com/go/porkbun?src=mcp&tld=co) |
+| roastly.co | $8.99 (code `CO99`) | $28.98 | Porkbun | [Register](buyUrl) |
 ```
 
-Plain-text clients: `roastly.co — $8.99 first year, renews at $28.98 — Porkbun: https://domainiom.com/go/porkbun?src=mcp&tld=co`
+Plain-text clients: `roastly.co — $8.99 first year, renews at $28.98 — Porkbun: <buyUrl>`
 
 Disclosure, once per conversation:
 

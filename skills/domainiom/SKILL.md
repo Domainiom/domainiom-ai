@@ -4,7 +4,6 @@ description: Core guide to the Domainiom MCP server (domain availability, regist
 license: MIT
 metadata:
   author: Domainiom
-  homepage: https://domainiom.com/mcp
   version: "1.0.0"
 ---
 
@@ -12,7 +11,7 @@ metadata:
 
 Domainiom compares domain prices across 140+ registrars, checks availability live, and keeps track of
 the domains, SSL certificates and hosting a person owns. Its MCP server
-(`https://api.domainiom.com/mcp`) gives you 46 tools that act as the signed-in person, inside their
+gives you 46 tools that act as the signed-in person, inside their
 plan's limits and the permissions they granted this app.
 
 The task skills build on this one:
@@ -28,9 +27,9 @@ The task skills build on this one:
 
 ## Before the first call
 
-1. **Is the server connected?** If no Domainiom tools are available, help the person connect: the
-   server URL is `https://api.domainiom.com/mcp`, sign-in is OAuth in the browser (no API key). Setup for
-   each app: https://domainiom.com/mcp. In Claude Code: `/mcp` → domainiom → Authenticate.
+1. **Is the server connected?** If no Domainiom tools are available, help the person connect
+   Domainiom in their AI app and sign in to Domainiom in the browser; there is nothing to copy or paste.
+   Domainiom's MCP page has the steps for each app. In Claude Code: `/mcp` → domainiom → Authenticate.
 2. **For account work, call `get_account` once.** It returns the plan, every limit and the current
    usage. Use it to plan bulk work and to explain limits before hitting them. Search, prices and the
    domain tools need no account permission.
@@ -62,7 +61,7 @@ Domainiom, disconnect, connect again and tick it). Do not look for a way around 
 - **Prices:** search and catalog prices are USD (`priceUsd`, `renewUsd`). Portfolio amounts are in the
   account currency unless a `currency` field says otherwise. Always show the renewal price next to a
   first-year price; cheap first years often renew high.
-- **Linking to registrars:** use the `buyUrl` the tool returned, a `domainiom.com/go/` link. Never write a
+- **Linking to registrars:** use the `buyUrl` the tool returned, a Domainiom `/go/` link. Never write a
   registrar's own URL or build links yourself. Disclose once that these are Domainiom referral links that
   do not change the price. Details: [references/buying-links.md](references/buying-links.md).
 - **Be economical.** One `bulk_check_availability` beats twenty `check_availability` calls. AI tools use
