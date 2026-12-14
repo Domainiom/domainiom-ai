@@ -18,7 +18,7 @@ of one domain that is plenty; for many domains, pace yourself. Read the `domaini
 |---|---|
 | "Who owns it / when does it expire?" | `whois_lookup` (+ `domain_age`) |
 | "I changed DNS, is it live?" | `dns_propagation` for the changed type, then `dns_lookup` |
-| "Is my SSL OK?" | `ssl_check` `{ hostname }` (also `www.` if the site uses it) |
+| "Is my SSL OK?" | `ssl_check` `{ hostname }` (also the www host if the site uses it) |
 | "My emails go to spam" | `email_auth_check`, then `dns_lookup` `MX` and `TXT` |
 | "Full audit" | all of the below, in this order |
 
@@ -53,8 +53,8 @@ one or two lines and the exact record to add when there is one:
 ```markdown
 **example.com: 2 problems, 1 warning**
 
-🔴 DMARC missing — add TXT `_dmarc.example.com` = `v=DMARC1; p=quarantine; rua=mailto:dmarc@example.com`
-🔴 SSL for www.example.com expires in 6 days (Let's Encrypt) — check the auto-renewal on the server
+🔴 DMARC missing — add a TXT record on `_dmarc` = `v=DMARC1; p=quarantine`, plus a `rua` tag for reports
+🔴 SSL for the www host expires in 6 days (Let's Encrypt) — check the auto-renewal on the server
 🟡 No registrar lock — turn on "transfer lock" at the registrar
 🟢 SPF valid (3 lookups) · MX ok · expires 2027-08-04
 ```

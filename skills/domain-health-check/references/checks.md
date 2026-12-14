@@ -25,7 +25,7 @@ EPP status meanings: `ok` (no restrictions), `client*Prohibited` (registrar lock
 | MX points to a CNAME | 🟡 | Point MX to a hostname with A/AAAA. |
 | CNAME to a service that no longer exists (e.g. an unclaimed cloud bucket or app) | 🔴 | Remove it: subdomain takeover risk. |
 | Resolvers disagree hours after a change | 🟡 | Old TTL or wrong name servers; check NS at the registrar. Some disagreement in the first minutes is normal. |
-| No CAA | 🟢/🟡 | Optional: `0 issue "letsencrypt.org"` (or the CA in use) limits who can issue certificates. |
+| No CAA | 🟢/🟡 | Optional: a CAA `issue` record naming the CA in use limits who can issue certificates. |
 
 ## SSL (ssl_check)
 
@@ -46,7 +46,7 @@ EPP status meanings: `ok` (no restrictions), `client*Prohibited` (registrar lock
 | Two or more SPF records | 🔴 | Merge into one; multiple SPF records fail. |
 | SPF over 10 DNS lookups | 🔴 | Remove unused includes or flatten. |
 | SPF `+all` | 🔴 | Never; use `~all` or `-all`. |
-| No DMARC | 🔴 | TXT `_dmarc`: start `p=none; rua=mailto:…`, move to `quarantine`, then `reject`. |
+| No DMARC | 🔴 | TXT `_dmarc`: start with `p=none` and a `rua` address for reports, move to `quarantine`, then `reject`. |
 | DMARC `p=none` for months | 🟡 | Tighten once reports look clean. |
 | DKIM not found | 🟡 | Needs the provider's selector; if unknown, say it could not be verified. |
 | Domain sends no email | — | Protect it: `v=spf1 -all` and `v=DMARC1; p=reject`. |

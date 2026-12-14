@@ -16,7 +16,7 @@ Scopes: reading needs `account:read`; adding and changing needs `portfolio:write
 ## Import domains
 
 1. Collect names from whatever the person gives: a pasted list, a CSV, a registrar export, a sentence.
-   Normalise: lowercase, strip `http(s)://`, `www.`, paths and spaces; dedupe; convert IDNs with
+   Normalise: lowercase, strip the scheme, the www prefix, paths and spaces; dedupe; convert IDNs with
    `punycode_convert` only if the input has non-ASCII letters.
 2. Compare with `list_domains` (all pages) so you only add new ones; with `get_account` so you know how
    many fit.

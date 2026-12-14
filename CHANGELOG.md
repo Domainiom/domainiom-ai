@@ -6,6 +6,8 @@
   `assets/`.
 - `claude-directory` branch for the Claude plugin directory, built by `scripts/build-claude-directory.mjs`
   on every push to `main`.
+- Skills and commands no longer carry web addresses, emails or `$ARGUMENTS`; commands read the text typed
+  after them.
 
 ## 1.0.0 — 2026-12-14
 

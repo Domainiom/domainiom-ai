@@ -191,6 +191,7 @@ server.json              MCP Registry entry
 skills/                  Agent Skills, shared by every app
 configs/                 Ready-made config for each app
 openai/listing.json      OpenAI plugin directory listing and review cases
+directory/README.md      README of the Claude plugin directory copy
 assets/                  Logo and icon
 scripts/                 install-skills.sh, validate.mjs, package-skills.sh, package-openai.mjs,
                          build-claude-directory.mjs
@@ -209,7 +210,9 @@ node scripts/build-claude-directory.mjs  # Claude plugin directory copy in dist/
 
 The Claude plugin directory takes only Markdown, JSON, YAML, text and images, and reads `commands/` as
 Claude Code commands, so it tracks the `claude-directory` branch: a GitHub workflow rebuilds it from
-`main` on every push.
+`main` on every push. That copy has its own README (`directory/README.md`), and the build fails if a
+skill or command gains a web address, email, variable, install step or settings file name, which the
+directory's policy check refuses.
 
 The OpenAI package merges `openai/listing.json` into copies of `plugin.json` (as
 `extensions["com.openai"]`) and `mcp.json` (OAuth with dynamic client registration), so the files in

@@ -25,8 +25,8 @@ that one".
   -dunyasi, -sepeti, -market.
 - Check that the plain-ASCII form is not an unwanted English word.
 - `.com.tr` suits Turkish businesses. Check `tr` too with `check_availability` if Domainiom's catalog
-  lists it (`search_extensions` with query `tr`). Registration rules for country extensions vary by
-  registry: point the person to the registrar's requirements.
+  lists it (`search_extensions` with query `tr`). Registration rules for country extensions vary:
+  tell the person to read the registrar's rules for that extension.
 
 ## Quality checks
 

@@ -1,6 +1,6 @@
 # Domainiom MCP tool reference
 
-46 tools on `https://api.domainiom.com/mcp`. Every tool acts as the signed-in person, inside their plan's
+46 tools on Domainiom's MCP server. Every tool acts as the signed-in person, inside their plan's
 limits and the permissions (scopes) they allowed this app on the consent screen.
 
 - **Scope `none`**: any signed-in app can call it.
@@ -18,8 +18,8 @@ what you have.
 
 `check_availability`, `bulk_check_availability`, `generate_domain_names`, `get_extension_prices` and
 `list_coupons` return a `buyUrl` for every place to buy (a `forSale.buyUrl` for marketplace listings). These
-are Domainiom links (`https://domainiom.com/go/<registrar>?src=mcp&tld=<ext>`) that redirect to the
-registrar. Whenever you point the person to a registrar or a listing, link that `buyUrl`. Never write a
+are Domainiom links (path `/go/<registrar>`, with the extension and the source as parameters) that
+redirect to the registrar. Whenever you point the person to a registrar or a listing, link that `buyUrl`. Never write a
 registrar's own URL, and never build a `/go/` link by hand: use the one the tool returned. See
 `buying-links.md` for wording.
 
