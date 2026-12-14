@@ -40,7 +40,8 @@ choose permissions. You can disconnect any app under **Settings → AI apps** in
 
 ### Claude (claude.ai, Claude Desktop)
 
-Settings → **Connectors** → **Add custom connector** → URL `https://api.domainiom.com/mcp` → Connect.
+Open [Domainiom in Claude's directory](https://claude.ai/plugins/id/plugin_01XCF6rjMtvvh4752VhTtszM) and click **Add**, then connect and sign in. Or: Settings →
+**Connectors** → **Add custom connector** → URL `https://api.domainiom.com/mcp` → Connect.
 On Team and Enterprise plans an owner adds it under Organization settings → Connectors.
 
 To add the skills, zip each folder in [`skills/`](skills) and upload it in Claude's Skills settings

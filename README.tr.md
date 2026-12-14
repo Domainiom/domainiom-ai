@@ -36,7 +36,7 @@ uygulamaları** altından istediğiniz zaman kesebilirsiniz.
 
 | Uygulama | Nasıl |
 |---|---|
-| Claude (claude.ai, Desktop) | Ayarlar → **Connectors** → **Add custom connector** → `https://api.domainiom.com/mcp` |
+| Claude (claude.ai, Desktop) | [Claude dizinindeki sayfasından](https://claude.ai/plugins/id/plugin_01XCF6rjMtvvh4752VhTtszM) **Ekle**; ya da Ayarlar → **Connectors** → **Add custom connector** → `https://api.domainiom.com/mcp` |
 | Claude Code | [Claude plugin dizininden](https://claude.ai/customize/plugins/id/896d0ff7-7fae-4392-9fde-1a93010f3c5f%40anthropic-plugin-directory) ya da `/plugin marketplace add Domainiom/domainiom-ai`, sonra `/plugin install domainiom@domainiom`; ardından `/mcp` → Authenticate |
 | ChatGPT | [chatgpt.com/plugins](https://chatgpt.com/plugins) → **+** → **Add custom MCP server** → URL ve OAuth |
 | Codex | `codex plugin marketplace add Domainiom/domainiom-ai`, sonra `/plugins`; ya da `codex mcp add domainiom --url https://api.domainiom.com/mcp` ve `codex mcp login domainiom` |
