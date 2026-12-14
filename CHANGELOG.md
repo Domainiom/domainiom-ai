@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- OpenAI plugin directory package: `openai/listing.json`, `scripts/package-openai.mjs`, logo and icon in
+  `assets/`.
+
 ## 1.0.0 — 2026-12-14
 
 - Domainiom MCP server setup for Claude, Claude Code, ChatGPT, Codex, Gemini CLI, Antigravity, Cursor,

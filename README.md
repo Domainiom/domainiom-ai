@@ -190,7 +190,9 @@ gemini-extension.json    Gemini CLI extension (+ GEMINI.md, commands/)
 server.json              MCP Registry entry
 skills/                  Agent Skills, shared by every app
 configs/                 Ready-made config for each app
-scripts/                 install-skills.sh, validate.mjs
+openai/listing.json      OpenAI plugin directory listing and review cases
+assets/                  Logo and icon
+scripts/                 install-skills.sh, validate.mjs, package-skills.sh, package-openai.mjs
 ```
 
 ## Develop
@@ -199,7 +201,13 @@ scripts/                 install-skills.sh, validate.mjs
 node scripts/validate.mjs          # skills, manifests, configs
 claude plugin validate . --strict  # Claude Code plugin and marketplace
 claude --plugin-dir .              # try the plugin without installing
+./scripts/package-skills.sh        # one zip per skill in dist/, for skill uploads
+node scripts/package-openai.mjs    # dist/openai/domainiom.zip for the OpenAI plugin directory
 ```
+
+The OpenAI package merges `openai/listing.json` into copies of `plugin.json` (as
+`extensions["com.openai"]`) and `mcp.json` (OAuth with dynamic client registration), so the files in
+the repo stay valid for every other app. `--check` validates the listing without writing the ZIP.
 
 Issues and ideas: [GitHub issues](https://github.com/Domainiom/domainiom-ai/issues) or
 hello@domainiom.com. Privacy: [domainiom.com/legal/privacy](https://domainiom.com/legal/privacy).

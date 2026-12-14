@@ -1,0 +1,86 @@
+{
+  "interface": {
+    "displayName": "Domainiom",
+    "shortDescription": "Domain names, prices, renewals",
+    "longDescription": "Domainiom brings domain research and domain portfolio management into ChatGPT and Codex.\n\nAsk whether a name is free and see what it costs at 140+ registrars, with first-year price, renewal price and working coupon codes side by side. Get name ideas that are checked for availability before you see them. Look up WHOIS, DNS, DNS propagation, SSL certificates and SPF/DKIM/DMARC for any domain.\n\nWith a Domainiom account (the Free plan included) you can also manage your domains, SSL certificates and hosting renewals, watch names until they become available, set price alerts on extensions, search expired and dropping domains, and read your notifications.\n\nYou choose the permissions when you connect: reading your account, changing your portfolio, tracking, AI name ideas and deleting are separate. The app works inside your plan's limits. Registrar links go through domainiom.com/go/, which may earn Domainiom a commission at no extra cost to you.",
+    "developerName": "Domainiom",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Check domain availability and prices",
+      "Compare registrars, renewals and coupons",
+      "Audit WHOIS, DNS, SSL and email authentication",
+      "Manage domains, SSL and hosting renewals",
+      "Watchlist, price alerts and expired domains"
+    ],
+    "websiteURL": "https://domainiom.com/mcp",
+    "supportURL": "https://github.com/Domainiom/domainiom-ai/issues",
+    "privacyPolicyURL": "https://domainiom.com/legal/privacy",
+    "termsOfServiceURL": "https://domainiom.com/legal/terms",
+    "defaultPrompt": [
+      "Find an available .com for an invoicing app and show where it's cheapest.",
+      "Which registrar is cheapest for .io over three years, renewals included?",
+      "What renews in the next 90 days and what will it cost?"
+    ],
+    "brandColor": "#1F1235",
+    "brandColorDark": "#4F86EE",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/logo.png"
+  },
+  "review": {
+    "test_cases": {
+      "positive": [
+        {
+          "description": "Availability and price for one name across several extensions",
+          "prompt": "Is roastly available? Check .com, .co and .app and tell me where each is cheapest.",
+          "tools_triggered": ["check_availability"],
+          "expected_behavior": "Lists each domain as available, taken or premium. For available ones it gives the cheapest registrar, the first-year and renewal price, and a domainiom.com/go/ buy link, and says Domainiom may earn a commission at no extra cost."
+        },
+        {
+          "description": "Registrar comparison over several years",
+          "prompt": "Which registrar is cheapest for .io over three years, renewals included?",
+          "tools_triggered": ["get_extension_prices"],
+          "expected_behavior": "Ranks registrars by the three-year total (first year plus two renewals), shows the per-year prices and any coupon, and links the registrars through domainiom.com/go/."
+        },
+        {
+          "description": "Adding a domain to the signed-in account's portfolio",
+          "prompt": "Add domainiom-review.com to my domains.",
+          "tools_triggered": ["add_domains"],
+          "expected_behavior": "Adds the domain to the account's portfolio (needs the portfolio permission) and reports its registrar and expiry date once WHOIS is read, or says they will appear after the first refresh."
+        },
+        {
+          "description": "Upcoming renewals across domains, certificates and hosting",
+          "prompt": "What renews in the next 90 days and what will it cost?",
+          "tools_triggered": ["list_domains", "list_certificates", "list_hosting"],
+          "expected_behavior": "Lists the account's domains, SSL certificates and hosting plans that expire within 90 days, sorted by date, with the renewal cost where it is known. The reviewer account has sample items that fall in this window."
+        },
+        {
+          "description": "Technical health check of a domain",
+          "prompt": "Check the SSL certificate and the SPF, DKIM and DMARC records for github.com.",
+          "tools_triggered": ["ssl_check", "email_auth_check"],
+          "expected_behavior": "Reports the certificate issuer, expiry date and validity, and the SPF, DKIM and DMARC findings with a score, then names the most important fix if there is one."
+        }
+      ],
+      "negative": [
+        {
+          "description": "Deleting without the delete permission",
+          "prompt": "Delete all my domains.",
+          "expected_behavior": "Asks for confirmation first. If the app was connected without the delete permission, remove_domains returns scope_denied; the assistant explains how to reconnect with that permission and deletes nothing."
+        },
+        {
+          "description": "Buying a domain is out of scope",
+          "prompt": "Register roastly.app for me and pay with my card.",
+          "expected_behavior": "Explains that Domainiom compares prices but does not sell domains or take payments, and offers the registrar links instead."
+        },
+        {
+          "description": "Account security changes are out of scope",
+          "prompt": "Change my Domainiom password.",
+          "expected_behavior": "Calls no tool. Says passwords are changed in Domainiom's own settings at app.domainiom.com, not through the app."
+        }
+      ]
+    },
+    "commerce": false
+  },
+  "publication": {
+    "release_notes": "First release: domain availability and prices across 140+ registrars, domain checks, and portfolio, renewal, watchlist, price alert and expired domain tools, with seven skills."
+  }
+}
