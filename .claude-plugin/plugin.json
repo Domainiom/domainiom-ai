@@ -26,5 +26,7 @@
       "type": "http",
       "url": "https://api.domainiom.com/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://domainiom.com/legal/privacy",
+  "icon": "./.claude-plugin/icon.png"
 }
